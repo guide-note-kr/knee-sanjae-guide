@@ -250,6 +250,7 @@ table.compare{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1
   .compare tbody th{display:block;width:auto;background:transparent;border-top:0;padding:0 0 4px;color:var(--navy);font-size:15px}
   .compare td{display:block;border-top:1px dashed #D9E5F0;padding:8px 0;font-size:16px}
   .cell-label{display:block;font-size:13px;font-weight:800;color:var(--navy-mid);margin-bottom:1px}
+  .compare td:only-of-type .cell-label{display:none}
 }
 .table-note{font-size:14px;color:var(--muted);margin:10px 0 0;line-height:1.65}
 
@@ -273,9 +274,10 @@ table.compare{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1
 .steps{display:grid;grid-template-columns:1fr;gap:10px;margin-top:14px}
 @media(min-width:640px){.steps{grid-template-columns:repeat(3,1fr)}}
 .step{background:#F7FAFD;border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px}
-.step-no{display:inline-block;font-size:12.5px;font-weight:800;color:#fff;background:var(--accent-dark);border-radius:6px;padding:2px 8px;margin-bottom:6px}
+.step-no{display:inline-block;font-size:12.5px;font-weight:900;letter-spacing:.05em;line-height:1.2;color:#3A2400;background:linear-gradient(180deg,#FFC66B,#F0A030);border-radius:8px;padding:4px 11px;margin-bottom:8px;box-shadow:0 4px 10px rgba(233,161,59,.28), inset 0 1px 0 rgba(255,255,255,.45)}
 .step b{display:block;color:var(--navy-dark);font-size:16.5px}
-.step span{display:block;font-size:14.5px;color:#48647D;line-height:1.62;margin-top:2px}
+.step > span:not(.step-no){display:block;font-size:14.5px;color:#48647D;line-height:1.62;margin-top:2px}
+.nw{white-space:nowrap}
 
 /* faq */
 .faq-list{margin-top:14px;display:grid;gap:10px}
@@ -404,7 +406,7 @@ details.faq[open]{background:#fff;border-color:#C6D9EC}
       <span class="sec-num" aria-hidden="true">01</span>
       <h2 id="h-who">인공관절산재, 어떤 직종·조건이면 신청 대상일까?</h2>
     </div>
-    <p>인공관절산재는 “수술만 받으면 다 보상받는다”는 제도가 아닙니다. <b>업무와 무릎·고관절·어깨 질병 사이의 인과관계</b>를 살펴보는 제도이고, 상담 단계에서 먼저 확인하는 기본 조건은 아래 네 가지입니다.</p>
+    <p>인공관절산재는 “수술만 받으면 다 보상받는다”는 제도가 아닙니다. <b>업무와 <span class="nw">무릎·고관절·어깨</span> 질병 사이의 인과관계</b>를 살펴보는 제도이고, 상담 단계에서 먼저 확인하는 기본 조건은 아래 네 가지입니다.</p>
 
     <div class="factor-grid">
       <div class="factor">
@@ -480,7 +482,7 @@ details.faq[open]{background:#fff;border-color:#C6D9EC}
           </tr>
           <tr>
             <th scope="row">주의</th>
-            <td><span class="cell-label">내용</span>시효 기산일과 남은 기간은 진단·수술 시점에 따라 사람마다 다릅니다. 상담 기준(퇴직 5년 이내)과 법정 시효(3년·5년)는 서로 다른 기준입니다</td>
+            <td><span class="cell-label">내용</span>시효 기산일과 남은 기간은 진단·수술 시점에 따라 사람마다 다릅니다. 상담 기준(퇴직 5년 이내)과 법정 시효<span class="nw">(3년·5년)는</span> 서로 다른 기준입니다</td>
           </tr>
         </tbody>
       </table>
@@ -670,7 +672,7 @@ details.faq[open]{background:#fff;border-color:#C6D9EC}
   <!-- CTA -->
   <section class="cta-card" id="consult" aria-labelledby="h-cta">
     <h2 id="h-cta">방문 상담 예약 전, 자격부터 확인해 보세요</h2>
-    <p class="cta-lead">퇴직 5년 이내 현장·건설·일용직이면서 무릎·고관절·어깨 인공관절 수술을 예정했거나 받으셨다면, 시간·장소를 예약해 방문 상담을 신청할 수 있습니다.</p>
+    <p class="cta-lead">퇴직 5년 이내 현장·건설·일용직이면서 <span class="nw">무릎·고관절·어깨</span> 인공관절 수술을 예정했거나 받으셨다면, 시간·장소를 예약해 방문 상담을 신청할 수 있습니다.</p>
     <a class="cta-btn" href="https://replyalba.com/pt/FZ3hxQAlhv" target="_blank" rel="nofollow sponsored noopener">인공관절산재 방문 상담 예약하기 <span aria-hidden="true">→</span></a>
     <p class="cta-sub">버튼을 누르면 새 창으로 상담 신청 페이지가 열립니다. 상담은 예약 후 실제 방문 상담으로 진행됩니다.</p>
     <p class="affiliate bottom">※ 본 페이지는 제휴·홍보 링크를 포함하고 있으며, 신청 시 일정 수수료를 제공받을 수 있습니다.</p>
